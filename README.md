@@ -49,7 +49,7 @@ HealthBot is a responsive healthcare information chatbot built with HTML, CSS, b
 
    For development with automatic server restarts, use `npm run dev`.
 
-4. Open [http://localhost:3000](http://localhost:3000).
+4. Open [http://https://healthbot-6hbm.onrender.com](http://https://healthbot-6hbm.onrender.com).
 
 ## Firebase Authentication setup
 
