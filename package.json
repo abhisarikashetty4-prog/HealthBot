@@ -1,0 +1,20 @@
+{
+  "name": "healthbot-healthcare-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A general healthcare information chatbot with a secure OpenAI-backed Express API.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@google/genai": "^3.7.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "jspdf": "^4.2.1"
+  }
+}
