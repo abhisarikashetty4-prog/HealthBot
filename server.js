@@ -1,6 +1,7 @@
 require("dotenv").config();
 
 const express = require("express");
+const cors = require("cors");
 const path = require("path");
 const { GoogleGenAI } = require("@google/genai");
 
@@ -98,9 +99,14 @@ const safetyInstructions = `You are HealthBot, a healthcare information assistan
 - If a user describes an emergency or severe symptoms, advise them to seek emergency medical help immediately.
 - Always use the user's selected response language: English, Hindi, or Kannada.`;
 
-app.disable("x-powered-by");
-app.use(express.json({ limit: "32kb" }));
-app.use("/vendor", express.static(path.join(__dirname, "node_modules", "jspdf", "dist")));
+
+app.use("/vendor", express.static(path.join(__dapp.disable("x-powered-by");
+
+app.use(cors({
+  origin: "https://health-bot-eign.vercel.app"
+}));
+
+app.use(express.json({ limit: "32kb" }));irname, "node_modules", "jspdf", "dist")));
 app.use(express.static(publicDirectory));
 
 app.get("/api/health", (_request, response) => {
