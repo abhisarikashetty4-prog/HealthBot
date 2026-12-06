@@ -106,7 +106,10 @@ app.use(cors({
   origin: "https://health-bot-eign.vercel.app"
 }));
 
-app.use(express.json({ limit: "32kb" }));irname, "node_modules", "jspdf", "dist")));
+app.use(express.json({ limit: "32kb" }));
+
+app.use("/vendor", express.static(path.join(__dirname, "node_modules", "jspdf", "dist")));
+
 app.use(express.static(publicDirectory));
 
 app.get("/api/health", (_request, response) => {
